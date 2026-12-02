@@ -42,8 +42,33 @@
       "paso": "Aprobación de redacción final",
       "fecha": "2026-11-17",
       "estado": "completado"
+    },
+    {
+      "paso": "Número de Decreto",
+      "fecha": "2026-11-17",
+      "estado": "completado"
+    },
+    {
+      "paso": "Fecha envío al ejecutivo",
+      "fecha": "2026-11-25",
+      "estado": "completado"
+    },
+    {
+      "paso": "Sanciones",
+      "fecha": "2026-11-27",
+      "estado": "completado"
+    },
+    {
+      "paso": "Publicación diario oficial",
+      "fecha": "2026-12-01",
+      "estado": "completado"
+    },
+    {
+      "paso": "Fecha de entrada en vigencia",
+      "fecha": "2026-12-02",
+      "estado": "completado"
     }
   ],
   "fuente_url": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6522",
-  "recolectado_en": "2026-11-28T14:56:18+00:00"
+  "recolectado_en": "2026-12-02T00:58:04+00:00"
 }
