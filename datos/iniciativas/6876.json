@@ -51,8 +51,33 @@
       "paso": "Aprobación de redacción final",
       "fecha": "2026-11-10",
       "estado": "completado"
+    },
+    {
+      "paso": "Número de Decreto",
+      "fecha": "2026-11-10",
+      "estado": "completado"
+    },
+    {
+      "paso": "Fecha envío al ejecutivo",
+      "fecha": "2026-11-19",
+      "estado": "completado"
+    },
+    {
+      "paso": "Sanciones",
+      "fecha": "2026-11-27",
+      "estado": "completado"
+    },
+    {
+      "paso": "Publicación diario oficial",
+      "fecha": "2026-12-01",
+      "estado": "completado"
+    },
+    {
+      "paso": "Fecha de entrada en vigencia",
+      "fecha": "2026-12-09",
+      "estado": "completado"
     }
   ],
   "fuente_url": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6508",
-  "recolectado_en": "2026-11-29T14:55:20+00:00"
+  "recolectado_en": "2026-12-03T06:04:58+00:00"
 }
