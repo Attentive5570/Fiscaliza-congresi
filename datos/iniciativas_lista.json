@@ -328,14 +328,6 @@
     "pdf_url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/15520-6264.pdf"
   },
   {
-    "numero": "6274",
-    "fecha_pleno": "2023-09-27",
-    "texto_oficial": "Iniciativa que dispone aprobar Ley de Fomento y Fortalecimiento al Sistema de Lectoescritura Braille.",
-    "detalle_url": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6024",
-    "id_interno": 6024,
-    "pdf_url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/83058-6274.pdf"
-  },
-  {
     "numero": "6280",
     "fecha_pleno": "2024-04-04",
     "texto_oficial": "Iniciativa que dispone aprobar Ley Contra la Violencia Sexual Digital.",
@@ -350,22 +342,6 @@
     "detalle_url": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6101",
     "id_interno": 6101,
     "pdf_url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/56c8b-6292.pdf"
-  },
-  {
-    "numero": "6293",
-    "fecha_pleno": "2023-09-27",
-    "texto_oficial": "Iniciativa que dispone aprobar Ley de Exención del Impuesto al Valor Agregado -IVA- y Derechos Arancelarios a las Importaciones de Bienes, Suministros, Donaciones e Insumos que realice la Entidad \"Organización Cristiana de Beneficio Social, Esperanza de Vida ONG\", en el...",
-    "detalle_url": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6023",
-    "id_interno": 6023,
-    "pdf_url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/94e36-6293.pdf"
-  },
-  {
-    "numero": "6294",
-    "fecha_pleno": "2023-09-27",
-    "texto_oficial": "Iniciativa que dispone aprobar Ley para el Desarrollo Integral del Sector Productivo Primario y Agropecuario.",
-    "detalle_url": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6022",
-    "id_interno": 6022,
-    "pdf_url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/eaa2d-6294.pdf"
   },
   {
     "numero": "6298",
@@ -3592,12 +3568,36 @@
     "pdf_url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/963f6-6823.pdf"
   },
   {
+    "numero": "6824",
+    "fecha_pleno": "2026-12-03",
+    "texto_oficial": "Iniciativa que dispone aprobar Ley de Remesa Justa para Nuestros Migrantes.",
+    "detalle_url": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6528",
+    "id_interno": 6528,
+    "pdf_url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/f1543-6824.pdf"
+  },
+  {
+    "numero": "6825",
+    "fecha_pleno": "2026-12-03",
+    "texto_oficial": "Iniciativa que dispone aprobar Ley del Sistema Nacional de Vigilancia, Coordinación y Respuesta Inteligente.",
+    "detalle_url": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6529",
+    "id_interno": 6529,
+    "pdf_url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/3d0bd-6825.pdf"
+  },
+  {
     "numero": "6826",
     "fecha_pleno": "2026-09-08",
     "texto_oficial": "Iniciativa que dispone aprobar Ley de Protección al Trabajador de la Calle y Defensa de la Economía Popular.",
     "detalle_url": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6477",
     "id_interno": 6477,
     "pdf_url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/ea872-6826.pdf"
+  },
+  {
+    "numero": "6827",
+    "fecha_pleno": "2026-12-03",
+    "texto_oficial": "Iniciativa que dispone aprobar Ley de Derecho Universal a Cuidados Paliativos en Guatemala.",
+    "detalle_url": "https://www.congreso.gob.gt/detalle_pdf/iniciativas/6530",
+    "id_interno": 6530,
+    "pdf_url": "https://www.congreso.gob.gt/assets/uploads/info_legislativo/iniciativas/36374-6827.pdf"
   },
   {
     "numero": "6828",
